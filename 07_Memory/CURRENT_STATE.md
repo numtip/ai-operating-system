@@ -12,12 +12,15 @@ Prior: v1.5 Agent Bootstrap Automation (`v1.5.0-alpha.1`); v1.4 Context Optimize
 
 ## Last session
 
-2026-08-01 — v1.5 Agent Bootstrap Automation — **done** (gate, ADR-0012, CI success, tag pushed)
+2026-12-22 — RAE Attendance V2 audit + security hardening PR #164 — **done** (PR open)
 
-Handoff: [sessions/2026/2026-08-01-v1.5-agent-bootstrap-automation.md](sessions/2026/2026-08-01-v1.5-agent-bootstrap-automation.md)
+Handoff: [sessions/2026/2026-12-22-rae-attendance-v2-security-audit.md](sessions/2026/2026-12-22-rae-attendance-v2-security-audit.md)
+
+Previous: 2026-08-01 — v1.5 Agent Bootstrap Automation — **done** (gate, ADR-0012, CI success, tag pushed)
 
 ## Open items
 
+- **RAE Attendance V2 (2026-12-22):** audit + security hardening — PR #164 open ([project memory](projects/rae-attendance-system-v2.md)); awaiting CI/review/merge
 - Optional: create GitHub Release UI for `v1.5.0-alpha.1` (tag already on origin)
 - v1.6 design gates complete: Blueprint V4 baseline accepted, adapter contract, capability matrix, rollback plan, GOFFICE2026 pilot design (ADR-0013); Hermes install still approval-gated
 - GOFFICE2026 Pilot **Stage 0 (read-only)** executed 2026-08-09 — PASS_WITH_NOTES; evidence in `06_Research/pilots/v1.6-hermes/goffice2026/`
